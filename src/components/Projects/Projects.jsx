@@ -180,7 +180,7 @@ const CATEGORY_SECTIONS = [
                 description:
                     'An automated billing pipeline that generates branded PDF invoices, reconciles incoming Razorpay payment webhooks in real time, updates accounting ledgers, and dispatches monthly executive summaries.',
                 tech: ['Node.js', 'Razorpay Webhooks', 'Puppeteer', 'SendGrid'],
-                image: '/services/ai-automation.jpg',
+                image: '/Finance%20Automation%20Dashboard%20Overview.png',
                 metrics: '40+ Hrs Saved/Mo • 100% Webhook Reconciliation',
                 altText: 'Invoice & Reconciliation Automation built by Vincie Studios',
             },
@@ -190,7 +190,7 @@ const CATEGORY_SECTIONS = [
                 description:
                     'Multi-step intelligent automation that enriches inbound leads, scores buyer intent using custom AI prompts, triggers personalized email sequences, and alerts sales reps on Slack in under 3 seconds.',
                 tech: ['OpenAI API', 'n8n Workflows', 'PostgreSQL', 'Slack SDK'],
-                image: '/services/ai-snapshot.jpg',
+                image: '/LeadHub%20CRM%20Lead%20Management%20Dashboard.png',
                 metrics: '< 3s Lead Response • 3.1x Qualified Meetings',
                 altText: 'AI Lead Triage Automation built by Vincie Studios',
             },
@@ -200,7 +200,7 @@ const CATEGORY_SECTIONS = [
                 description:
                     'Real-time bidirectional synchronization between storefront orders and warehouse ERP systems, automating SKU deduction, courier waybill generation, and predictive low-stock alerts.',
                 tech: ['Python', 'Event Queues', 'REST Webhooks', 'Cloud Cron'],
-                image: '/services/devops-snapshot.jpg',
+                image: '/LogiTrack%20Logistics%20Dashboard.png',
                 metrics: '50k+ Daily Events • Zero Manual Data Entry',
                 altText: 'Multi-Warehouse ERP Sync Automation by Vincie Studios',
             },
