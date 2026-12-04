@@ -143,14 +143,14 @@ const CATEGORY_SECTIONS = [
                 altText: 'ACTTS CRM — Custom customer relationship management software engineered by Vincie Studios',
             },
             {
-                title: 'Enterprise Resource Planning Portal',
-                subtitle: 'Full-Stack Operations, Finance & Role Management',
+                title: 'TejasX Distributor Workspace',
+                subtitle: 'Inventory, Sales & Retailer Operations Platform',
                 description:
-                    'A comprehensive enterprise management software designed to streamline project tracking, financial calculations, and automated invoicing. Features interactive data grids, secure role-based employee permissions, and executive reporting.',
-                tech: ['React', 'Node.js', 'MongoDB', 'Tailwind CSS'],
-                image: '/erp.webp',
-                metrics: 'Role-Based Access • Automated Ledger & Invoicing',
-                altText: 'ERP Portal — Enterprise software built by Vincie Studios',
+                    'A distributor workspace for tracking stock, retailer accounts, sales, and payments in one place. The dashboard provides date and product filters, effective unsold-stock valuations, billed sales and payment summaries, plus printable and Excel reports.',
+                tech: ['Inventory Management', 'Retailer Accounts', 'Sales & Payments', 'Excel Reporting'],
+                image: '/tejasx-dashboard.jpeg',
+                metrics: 'Stock Valuation • Sales & Payments • Excel Reports',
+                altText: 'TejasX distributor dashboard showing report filters and stock, sales, payment, and unpaid-bill summaries',
             },
             {
                 title: 'MedCore Operations & Inventory Suite',
