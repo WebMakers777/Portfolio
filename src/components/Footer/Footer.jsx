@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import { Github, Instagram, Linkedin, ArrowUpRight } from 'lucide-react';
+import { Github, Instagram, ArrowUpRight } from 'lucide-react';
+import { FaLinkedin } from 'react-icons/fa';
 import ProcessModal from '../Common/ProcessModal';
 import './Footer.css';
 
@@ -112,7 +113,7 @@ const Footer = () => {
                             <div className="footer-col">
                                 <h4>Connect</h4>
                                 <a href="https://www.instagram.com/studiovincie" target="_blank" className="social-link" aria-label="Follow Vincie Studios on Instagram" rel="noopener noreferrer"><Instagram size={14} /> Instagram</a>
-                                <a href="https://www.linkedin.com/company/111233207" target="_blank" className="social-link" aria-label="Follow Vincie Studios on LinkedIn" rel="noopener noreferrer"><Linkedin size={14} /> LinkedIn</a>
+                                <a href="https://www.linkedin.com/company/111233207" target="_blank" className="social-link" aria-label="Follow Vincie Studios on LinkedIn" rel="noopener noreferrer"><FaLinkedin size={14} aria-hidden="true" /> LinkedIn</a>
                                 <a href="/contact" onClick={(e) => handleNavClick(e, '/contact')} className="social-link" aria-label="Contact Vincie Studios"><Github size={14} /> Start a Project</a>
                             </div>
                         </div>

@@ -100,15 +100,15 @@ const CATEGORY_SECTIONS = [
                 altText: 'Hansha Pharmaceuticals — High performance corporate website built by Vincie Studios',
             },
             {
-                title: 'Vincie Studios Flagship',
-                subtitle: 'Interactive WebGL & Motion Design Showcase',
+                title: 'StudyHive',
+                subtitle: 'Connected Workspace for Study Groups',
                 description:
-                    'A bespoke creative engineering showcase built with custom Three.js fluid shaders, hardware-accelerated scroll choreography, and zero-jitter Lenis physics tailored for forward-thinking founders.',
-                tech: ['React', 'Three.js WebGL', 'Framer Motion', 'Lenis'],
-                image: '/services/web-app.jpg',
-                demoUrl: 'https://www.vinciestudios.com',
-                metrics: '60fps WebGL Fluid • Full Semantic SEO',
-                altText: 'Vincie Studios — Interactive WebGL agency website built by Vincie Studios',
+                    'A shared study workspace that brings group chat, notes, whiteboards, meetings, calendars, tasks, and notifications together. StudyHive keeps study plans beside the conversation and helps groups catch up on decisions, action items, and open questions.',
+                tech: ['Group Chat & Notes', 'Whiteboard & Meetings', 'Tasks & Calendar', 'AI Catch-Up'],
+                image: '/studyhive.png',
+                demoUrl: 'https://studyhivee.vercel.app/',
+                metrics: '7 Connected Study Tools • One Shared Workspace',
+                altText: 'StudyHive study group workspace showing shared chat, tasks, and upcoming session',
             },
             {
                 title: 'AuraLuxe Headless Storefront',
