@@ -21,6 +21,7 @@ const ContactUs = lazy(() => import('./pages/ContactUs'));
 const Integrations = lazy(() => import('./pages/Integrations'));
 const FeaturesPage = lazy(() => import('./pages/Features'));
 const ServicePage = lazy(() => import('./pages/services/ServicePage'));
+const LegalPage = lazy(() => import('./pages/LegalPage'));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -135,6 +136,8 @@ function App() {
           <Route path="/partners" element={<Partners />} />
           <Route path="/integrations" element={<Integrations />} />
           <Route path="/contact" element={<ContactUs />} />
+          <Route path="/privacy-policy" element={<LegalPage />} />
+          <Route path="/terms" element={<LegalPage />} />
         </Routes>
       </Suspense>
 

@@ -126,8 +126,8 @@ const Footer = () => {
                         © {new Date().getFullYear()} Vincie Studios. All rights reserved
                     </div>
                     <div className="footer-legal">
-                        <a href="#privacy" onClick={(e) => handleNavClick(e, '#privacy')}>Privacy Policy</a>
-                        <a href="#terms" onClick={(e) => handleNavClick(e, '#terms')}>Terms of Use</a>
+                        <a href="/privacy-policy" onClick={(e) => handleNavClick(e, '/privacy-policy')}>Privacy Policy</a>
+                        <a href="/terms" onClick={(e) => handleNavClick(e, '/terms')}>Terms of Use</a>
                     </div>
                 </div>
             </div>

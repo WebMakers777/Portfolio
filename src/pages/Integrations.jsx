@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
+import { FaLinkedin } from 'react-icons/fa';
 import './Integrations.css';
 
 const allTools = [
@@ -119,13 +120,17 @@ const Integrations = () => {
               variants={fadeUp}
               title={tool.name}
             >
-              <img 
-                src={`https://cdn.simpleicons.org/${tool.slug}`} 
-                alt={`${tool.name} logo`} 
-                className="int-logo-img"
-                loading="lazy"
-                decoding="async"
-              />
+              {tool.slug === 'linkedin' ? (
+                <FaLinkedin className="int-logo-img int-linkedin-logo" aria-label="LinkedIn logo" />
+              ) : (
+                <img
+                  src={`https://cdn.simpleicons.org/${tool.slug}`}
+                  alt={`${tool.name} logo`}
+                  className="int-logo-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+              )}
               <span className="int-logo-name">{tool.name}</span>
             </motion.div>
           ))}
