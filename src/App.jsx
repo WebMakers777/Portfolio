@@ -35,6 +35,29 @@ function ScrollToTop() {
   return null;
 }
 
+function PageSkeleton() {
+  const { pathname } = useLocation();
+  const isPartners = pathname === '/partners';
+
+  return (
+    <main className={`page-loading-skeleton ${isPartners ? 'is-partners' : 'is-story'}`} role="status" aria-label={`Loading ${isPartners ? 'partners' : 'story'} page`}>
+      <span className="skeleton-block skeleton-eyebrow" />
+      <span className="skeleton-block skeleton-title" />
+      <span className="skeleton-block skeleton-description" />
+      <div className="skeleton-card-row" aria-hidden="true">
+        {Array.from({ length: isPartners ? 4 : 3 }, (_, index) => (
+          <div className="skeleton-block skeleton-card" key={index}>
+            {isPartners && <span className="skeleton-block skeleton-icon" />}
+            <span className="skeleton-block skeleton-card-title" />
+            <span className="skeleton-block skeleton-card-line" />
+            <span className="skeleton-block skeleton-card-line short" />
+          </div>
+        ))}
+      </div>
+    </main>
+  );
+}
+
 function App() {
   const [loading, setLoading] = useState(true);
   const [showCursor, setShowCursor] = useState(false);
@@ -120,7 +143,7 @@ function App() {
       <Navbar />
       <ScrollToTop />
 
-      <Suspense fallback={<div style={{minHeight:'100vh'}} />}>
+      <Suspense fallback={<PageSkeleton />}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/story" element={<Story />} />
