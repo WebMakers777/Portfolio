@@ -54,7 +54,7 @@ const Story = () => {
         </div>
 
         <div className="story-numbers-grid">
-          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={16} brightness={50}>
+          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={0} brightness={50}>
             <div className="number-card">
               <h3 className="number-value">50+</h3>
               <h4 className="number-title">Projects delivered</h4>
@@ -62,7 +62,7 @@ const Story = () => {
             </div>
           </GlassSurface>
 
-          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={16} brightness={50}>
+          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={0} brightness={50}>
             <div className="number-card">
               <h3 className="number-value">95%</h3>
               <h4 className="number-title">Client satisfaction</h4>
@@ -70,7 +70,7 @@ const Story = () => {
             </div>
           </GlassSurface>
 
-          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={16} brightness={50}>
+          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={0} brightness={50}>
             <div className="number-card">
               <h3 className="number-value">30+</h3>
               <h4 className="number-title">Team members</h4>
@@ -93,7 +93,7 @@ const Story = () => {
         </div>
 
         <div className="story-values-grid">
-          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={12}>
+          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={0}>
             <div className="value-card">
               <div className="motion-loop-container">
                 <img src="/story-loop-1.webp" alt="Focus on scale visual" className="motion-loop-visual anim-float-1" loading="lazy" />
@@ -103,7 +103,7 @@ const Story = () => {
             </div>
           </GlassSurface>
 
-          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={12}>
+          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={0}>
             <div className="value-card">
               <div className="motion-loop-container">
                 <img src="/story-loop-2.webp" alt="Team focus visual" className="motion-loop-visual anim-float-2" loading="lazy" />
@@ -113,7 +113,7 @@ const Story = () => {
             </div>
           </GlassSurface>
 
-          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={12}>
+          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={0}>
             <div className="value-card">
               <div className="motion-loop-container">
                 <img src="/story-loop-3.webp" alt="Engineering rigor visual" className="motion-loop-visual anim-float-3" loading="lazy" />
@@ -123,7 +123,7 @@ const Story = () => {
             </div>
           </GlassSurface>
 
-          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={12}>
+          <GlassSurface width="100%" height="auto" borderRadius={24} borderWidth={1} blur={0}>
             <div className="value-card">
               <div className="motion-loop-container">
                 <img src="/story-loop-4.webp" alt="Transparency visual" className="motion-loop-visual anim-float-4" loading="lazy" />
@@ -143,7 +143,7 @@ const Story = () => {
           <h2 className="story-title">A glimpse into how we work</h2>
         </div>
 
-        <GlassSurface width="100%" height="auto" borderRadius={32} borderWidth={1} blur={16} padding="0">
+        <GlassSurface width="100%" height="auto" borderRadius={32} borderWidth={1} blur={0} padding="0">
           <div className="story-split workspace-split-inner">
             <div className="story-split-content" style={{ position: 'static' }}>
               <div className="workspace-tabs">

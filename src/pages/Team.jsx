@@ -1,135 +1,69 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
-import GlassSurface from '../components/Common/GlassSurface';
 import './PageTheme.css';
 
-const teamMembers = [
-  {
-    name: 'Alex Rivera',
-    role: 'Founder & Technical Director',
-    bio: 'Former lead engineer at a Fortune 500. Obsessed with scalable architectures and perfect UI execution.',
-    avatar: 'https://i.pravatar.cc/150?img=11'
-  },
-  {
-    name: 'Samantha Chen',
-    role: 'Head of Product Design',
-    bio: 'Award-winning designer with a focus on immersive, glass-morphic web experiences and user psychology.',
-    avatar: 'https://i.pravatar.cc/150?img=5'
-  },
-  {
-    name: 'Marcus Thorne',
-    role: 'Lead AI Engineer',
-    bio: 'Pioneering integration of deep learning models into consumer-facing web applications.',
-    avatar: 'https://i.pravatar.cc/150?img=8'
-  },
-  {
-    name: 'Elena Rostova',
-    role: 'Full Stack Architect',
-    bio: 'Specialist in high-performance WebGL rendering and physics-based interactions.',
-    avatar: 'https://i.pravatar.cc/150?img=44'
-  }
+const disciplines = [
+  { number: '01', title: 'Product thinking', text: 'We start with the people, needs, and decisions the product must serve.' },
+  { number: '02', title: 'Design with purpose', text: 'We shape clear, considered experiences around real workflows.' },
+  { number: '03', title: 'Engineering that lasts', text: 'We build reliable systems with performance, maintainability, and growth in mind.' },
 ];
 
-const staggerContainer = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: { staggerChildren: 0.1 }
-  }
-};
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 40 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] } }
-};
+const steps = [
+  { number: '01', title: 'Understand', text: 'Align on the goal, audience, constraints, and what success should look like.' },
+  { number: '02', title: 'Shape', text: 'Turn the brief into a product direction, experience, and practical plan.' },
+  { number: '03', title: 'Build', text: 'Design and engineering move together, with regular reviews and clear progress.' },
+  { number: '04', title: 'Improve', text: 'Launch with care, learn from use, and keep making the product better.' },
+];
 
 const Team = () => {
   useEffect(() => {
     document.title = 'Our Team | Vincie Studios';
-    document.querySelector('meta[name="description"]')?.setAttribute('content', 'Meet the expert engineers and designers behind Vincie Studios building world-class MVPs and SaaS platforms.');
+    document.querySelector('meta[name="description"]')?.setAttribute(
+      'content',
+      'Learn how Vincie Studios brings product strategy, design, and engineering together to build thoughtful digital products.'
+    );
   }, []);
 
   return (
-    <div className="page-container">
-      <motion.div 
-        className="page-team-grid"
-        variants={staggerContainer}
-        initial="hidden"
-        animate="visible"
-      >
-        {teamMembers.map((member, i) => (
-          <motion.div key={i} variants={fadeUp}>
-            <a href="#" className="team-card-link">
-              <GlassSurface
-                className="team-card"
-                width="100%"
-                height="100%"
-                borderRadius={16}
-                borderWidth={1}
-                blur={16}
-                brightness={80}
-                opacity={0.8}
-                backgroundOpacity={0.05}
-                padding="24px"
-              >
-                <div className="team-info-top">
-                  <h3 className="team-name">{member.name}</h3>
-                  <p className="team-role">{member.role}</p>
-                </div>
-                <div className="team-image-placeholder">
-                  Image Placeholder
-                </div>
-              </GlassSurface>
-            </a>
-          </motion.div>
-        ))}
-      </motion.div>
+    <main className="page-container team-page">
+      <motion.header className="team-hero" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.65 }}>
+        <p className="team-eyebrow">THE PEOPLE BEHIND THE PRODUCT</p>
+        <h1>Small studio.<br /><span>Thoughtful work.</span></h1>
+        <p className="team-intro">Vincie Studios brings product thinking, design, and engineering into one collaborative team. We work closely with founders and businesses to turn ambitious ideas into useful, polished digital products.</p>
+      </motion.header>
 
-      {/* Join Our Team Section */}
-      <motion.div
-        variants={fadeUp}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, amount: 0.08 }}
-        className="join-team-section"
-      >
-        <GlassSurface
-          className="join-team-card"
-          width="100%"
-          height="auto"
-          borderRadius={32}
-          borderWidth={1}
-          blur={24}
-          brightness={30}
-          opacity={0.85}
-          backgroundOpacity={0.6}
-          padding="60px"
-        >
-          <div className="join-team-content">
-            <h2 className="join-team-title">Join our team</h2>
-            <p className="join-team-desc">
-              Automate ticket routing, responses, and escalations with intelligent support agents that scale with your customer base.
-            </p>
-            <div className="join-team-positions">
-              <span className="positions-label">Open positions right now:</span>
-              <div className="positions-badges">
-                <span className="position-badge">Frontend Engineer</span>
-                <span className="position-badge">Product Designer</span>
-                <span className="position-badge">Customer Success Lead</span>
-                <span className="position-badge">QA Engineer</span>
-                <span className="position-badge">Data Analyst</span>
-                <span className="position-badge">Cloud &amp; DevOps Engineer</span>
-              </div>
-            </div>
-          </div>
-          <div className="join-team-image">
-            <div className="team-image-placeholder large-placeholder">
-              Image / Video Placeholder
-            </div>
-          </div>
-        </GlassSurface>
-      </motion.div>
-    </div>
+      <section className="team-disciplines" aria-label="How we work">
+        {disciplines.map((item) => (
+          <article className="team-discipline" key={item.number}>
+            <span className="team-index">{item.number}</span>
+            <h2>{item.title}</h2>
+            <p>{item.text}</p>
+          </article>
+        ))}
+      </section>
+
+      <section className="team-method">
+        <div className="team-method-heading">
+          <p className="team-eyebrow">FROM FIRST CONVERSATION TO LAUNCH</p>
+          <h2>One team, working<br />through the whole journey.</h2>
+        </div>
+        <div className="team-steps">
+          {steps.map((step) => (
+            <article className="team-step" key={step.number}>
+              <span className="team-index">{step.number}</span>
+              <div><h3>{step.title}</h3><p>{step.text}</p></div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="team-contact">
+        <p className="team-eyebrow">LET’S BUILD SOMETHING USEFUL</p>
+        <h2>Have a product in mind?</h2>
+        <p>Tell us what you’re working on. We’ll bring the right mix of product, design, and engineering thinking to the conversation.</p>
+        <a href="/contact">Talk to the studio <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
   );
 };
 

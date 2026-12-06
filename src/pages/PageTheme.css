@@ -45,6 +45,27 @@
 }
 
 /* Team Grid Override */
+.team-page { color: #f8fafc; }
+.team-hero { max-width: 900px; margin: 0 auto 88px; text-align: center; }
+.team-eyebrow { color: #b99872; font-size: .76rem; font-weight: 700; letter-spacing: .18em; }
+.team-hero h1 { margin: 20px 0; font-size: clamp(3rem, 8vw, 6.6rem); line-height: .98; letter-spacing: -.065em; }
+.team-hero h1 span { color: #c5a47c; }
+.team-intro { max-width: 700px; margin: 0 auto; color: #b8c0cc; font-size: 1.12rem; line-height: 1.8; }
+.team-disciplines { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.team-discipline, .team-step { border-top: 1px solid rgba(197,164,124,.4); padding: 24px 8px; }
+.team-index { color: #c5a47c; font-size: .78rem; font-weight: 600; line-height: 1.4; letter-spacing: .12em; }
+.team-discipline h2, .team-step h3 { margin: 18px 0 10px; color: #f8fafc; font-size: 1.3rem; }
+.team-discipline p, .team-step p { color: #aeb8c6; line-height: 1.7; }
+.team-method { display: grid; grid-template-columns: .9fr 1.1fr; gap: 8vw; margin-top: 100px; padding: 64px; border: 1px solid rgba(255,255,255,.1); border-radius: 28px; background: rgba(15,23,42,.38); }
+.team-method-heading h2, .team-contact h2 { margin-top: 18px; color: #f8fafc; font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.08; letter-spacing: -.04em; }
+.team-step { display: flex; gap: 20px; padding: 16px 0; }
+.team-step h3 { margin: 0 0 6px; }
+.team-contact { margin: 90px auto 0; max-width: 720px; text-align: center; }
+.team-contact > p:not(.team-eyebrow) { color: #aeb8c6; line-height: 1.7; }
+.team-contact a { display: inline-flex; gap: 10px; margin-top: 24px; padding: 14px 22px; border-radius: 999px; background: #c5a47c; color: #101820; font-weight: 700; }
+.team-contact a:hover { transform: translateY(-2px); }
+@media (max-width: 760px) { .team-disciplines { grid-template-columns: 1fr; gap: 0; } .team-method { grid-template-columns: 1fr; padding: 30px 24px; margin-top: 64px; } .team-hero { margin-bottom: 54px; } }
+
 .page-team-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);

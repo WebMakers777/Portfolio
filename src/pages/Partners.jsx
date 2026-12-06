@@ -179,7 +179,7 @@ const Partners = () => {
           height="auto"
           borderRadius={32}
           borderWidth={1}
-          blur={16}
+          blur={0}
           className="page-surface partners-surface"
         >
           <div className="partners-page-inner">
@@ -254,8 +254,7 @@ const Partners = () => {
                               loading="lazy"
                               decoding="async"
                               onError={(e) => {
-                                e.target.onerror = null; // Prevent infinite loops
-                                e.target.src = `https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/${item.slug}.svg`;
+                                e.currentTarget.style.display = 'none';
                               }}
                             />
                           </div>
